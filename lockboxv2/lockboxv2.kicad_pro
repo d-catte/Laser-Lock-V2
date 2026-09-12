@@ -661,7 +661,7 @@
         "uuid": "20b324eb-634b-4c4c-a8c2-c1c4b60f6a12"
       }
     ],
-    "used_designators": "Q1-5,10k_R2-13,0.1uF_50V_C2-3,Panjit_30V_Q2-9,5.1_R2-3,R1,J1-5,33k_R2-5,S1M_1000V_D1,100K_R3,100K_R5,SMAJ15A\\-13\\-F_24.4V_D1,75k_R2-3,200K_R2,68_R2,30k_R2,S1,1uF_16V_C2-3,C1,D1,U1-6,100uF_25V_C1,4.7uF_25V_C2,L1,330_R1-8,LED1,#PWR1-40",
+    "used_designators": "75k_R2-3,SMAJ15A\\-13\\-F_24.4V_D1,200K_R2,100K_R3,100K_R5,S1M_1000V_D1,33k_R2-5,J1-5,R1,5.1_R2-3,Panjit_30V_Q2-9,10k_R2-13,Q1-5,0.1uF_50V_C2-3,#PWR1-40,LED1,330_R1-8,L1,4.7uF_25V_C2,100uF_25V_C1,U1-6,D1,C1,1uF_16V_C2-3,S1,30k_R2,68_R2",
     "variants": []
   },
   "sheets": [
