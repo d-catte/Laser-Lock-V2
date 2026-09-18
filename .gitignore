@@ -1,3 +1,5 @@
 
 /lockboxv2/lockboxv2-backups
 *.lck
+lockboxv2/_autosave-lockboxv2.kicad_sch
+lockboxv2/_autosave-lockboxv2.kicad_pcb
