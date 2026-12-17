@@ -3,3 +3,7 @@
 *.lck
 lockboxv2/_autosave-lockboxv2.kicad_sch
 lockboxv2/_autosave-lockboxv2.kicad_pcb
+/laserlock/target
+/LaserLockPanel/target
+/laserlock/.idea
+/laserlock/.idea
